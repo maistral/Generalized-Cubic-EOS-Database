@@ -11,7 +11,7 @@ The database is maintained as an evolving research resource. Cite the Zenodo DOI
 | `eos_constants.mat` | Optimized EOS constants and the associated fitted Soave alpha function parameters. |
 | `alpha_constants.mat` | EOS constants and optimized Mathias–Copeman (MC) and three-parameter Twu (TWU3P) alpha function parameters. The EOS constants are held fixed during this regression. |
 | `compound_index.csv` | Mapping between MATLAB row numbers, compound names, and CAS Registry Numbers (CASN) for the 100 compounds in the study. |
-| `binary_constants.mat` (if included) | Fitted binary interaction parameters for the van der Waals one-fluid and extended Mathias–Klotz–Prausnitz mixing rules. |
+| `binary_constants.mat` | Fitted binary interaction parameters for the van der Waals one-fluid and extended Mathias–Klotz–Prausnitz mixing rules. |
 
 Each pure component result matrix contains a row at the original compound index (MATLAB uses one-based indexing). The matrix position is the compound ID; there is no compound ID column within the pure component matrices. For example, row 7 is methanol (CASN 67-56-1), row 8 is ethanol (64-17-5), and row 64 is water (7732-18-5).
 
