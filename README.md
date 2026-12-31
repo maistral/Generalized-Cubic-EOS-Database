@@ -130,7 +130,7 @@ The alpha functions use TR = T/TC:
 
 For any later matrix containing n alpha parameters, the general column count is 16+n. The six EOS constants occupy columns 1–6; alpha parameters occupy columns 7 through 6+n; ZM, TC, PC, ZC, ω, and the five error values follow in the order specified above.
 
-## 4. Binary interaction parameter matrices (if provided)
+## 4. Binary interaction parameter matrices 
 
 The binary database format uses one matrix per EOS, alpha function, and fitted mixing rule. Example variable name:
 
